@@ -1,0 +1,73 @@
+*,*::before,*::after{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+  min-height: 100dvh;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+}
+
+body > .form-container {
+  box-shadow: 0px 0px 3px rgb(72, 72, 72);
+  padding-block: 2rem;
+  font-size: 1.1rem;
+  border-radius: 0.5rem;
+  width: min(100%,500px);
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+}
+.form-container > form{
+  width: 85%;
+  display: flex;
+  flex-direction: column;
+}
+form  input{
+  outline: transparent;
+  border: none;
+  border-bottom: 1px solid black;
+  font-size: 1.1rem;
+  padding: 0.5rem 0.8rem;
+}
+
+body > .form-container > form > .form-group{
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  margin-block: 1rem;
+}
+
+form > button{
+  background-color: black;
+  border: none;
+  color: white;
+  font-size: 1.1rem;
+  font-family: inherit;
+  padding: 0.4rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  cursor: pointer;
+}
+
+.login-suggest{
+  font-size: 1rem;
+  display: flex;
+  gap: 0.2rem;
+  flex-wrap: wrap;
+}
+.login-suggest > a{
+  color: black;
+}
+
+.error{
+  color: red;
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/css/createPost.css">
+  <title>Create Post</title>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Create Post</h2>
+    <form action="/new" method="post">
+      <div class="form-group">
+        <label for="postTitle">Title</label>
+        <input type="text" name="postTitle" id="postTitle">
+        <small class="error"><%= locals.errors?.postTitle?.msg || '' %></small>
+      </div>
+      <div class="form-group">
+        <label for="postContent">Post Content</label>
+        <textarea name="postContent" id="postContent"></textarea>
+        <small class="error"><%= locals.errors?.postContent?.msg || '' %></small>
+      </div>
+      <button class="create-post--btn" type="submit">Create Post</button>
+    </form>
+  </div>
+</body>
+</html>

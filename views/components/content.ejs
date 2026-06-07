@@ -1,0 +1,25 @@
+  <div class="content">
+    <div class="greeting-wrapper">
+        <p class="greeting">Welcome,<%= locals.user.firstName %></p>
+        <a href="/log-out" class="log-out"><span class="material-symbols-outlined">logout</span></a>
+    </div>
+    <% if(!locals.user.isMember) { %>
+      <div class="membership-suggestion">
+        <small>Want to make a post ? <a href="/register-member" class="membership">Become a member</a></small>
+      </div>
+    <% } %>
+    <% if(locals.user.isMember) { %>
+      <div class="create-post--wrapper">
+        <a href="/new" class="create-post">Create Post</a>
+      </div>
+    <% } %>    
+    <div class="posts-container">
+      <% if(locals.posts.length === 0){ %>
+        <p>No posts found.</p>
+      <% }else{ %>
+        <% locals.posts.forEach(post => { %>
+          <%- include("post",{post: post}) %>
+        <% }); %>
+      <% } %>
+    </div>
+  </div>

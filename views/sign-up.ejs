@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/css/signUp.css">
+  <title>Sign Up</title>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Sign Up</h2>
+    <form action="/sign-up" method="post">
+      
+        <div class="form-group">
+          <label for="firstName">First Name</label>
+          <input type="text" name="first_name" id="firstName" required autocomplete="given-name"
+          value="<%= locals.userData?.first_name || '' %>">
+          <small class="error"><%= locals.errors?.first_name?.msg || '' %></small>
+        </div>
+
+        <div class="form-group">
+          <label for="lastName">Last Name</label>
+          <input type="text" name="last_name" id="lastName" required autocomplete="family-name"
+          value="<%= locals.userData?.last_name || '' %>">
+          <small class="error"><%= locals.errors?.last_name?.msg || '' %></small>
+        </div>
+
+        <div class="form-group">
+          <label for="username">Create a username</label>
+          <input type="text" name="username" id="username" required autocomplete="username"
+          value="<%= locals.userData?.username || '' %>">
+          <small class="error"><%= locals.errors?.username?.msg || '' %></small>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" name="password" id="password" required autocomplete="new-password">
+          <small class="error"><%= locals.errors?.password?.msg || '' %></small>
+        </div>
+
+        <div class="form-group">
+          <label for="confirmPassword">Confirm Password</label>
+          <input type="password" name="confirm_password" id="confirmPassword" required autocomplete="new-password">
+          <small class="error"><%= locals.errors?.confirm_password?.msg || '' %></small>
+        </div>
+
+      <button type="submit">Submit</button>
+      <div class="login-suggest">
+        <p class="login-msg">Already have an account ?</p>
+        <a href="/log-in">Log In</a>
+      </div>
+    </form>
+  </div>
+</body>
+</html>

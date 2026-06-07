@@ -1,0 +1,35 @@
+{
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "connect-pg-simple": "^10.0.0",
+    "ejs": "^6.0.1",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "express-validator": "^7.3.2",
+    "passport": "^0.7.0",
+    "passport-local": "^1.0.0",
+    "pg": "^8.21.0"
+  },
+  "name": "top-members-only",
+  "version": "1.0.0",
+  "description": "Members Only Clubhouse Type Application for TOP ( The Odin Project ) to practice authentication. An exclusive clubhouse where your members can write anonymous posts. Inside the clubhouse, members can see who the author of a post is, but outside they can only see the story and wonder who wrote it.",
+  "main": "app.js",
+  "scripts": {
+    "dev": "node --env-file=.env --watch app.js",
+    "start": "node app.js",
+    "start:local": "node --env-file=.env app.js",
+    "seed": "node --env-file=.env db/seed.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coderbinary/top-members-only.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/coderbinary/top-members-only/issues"
+  },
+  "homepage": "https://github.com/coderbinary/top-members-only#readme"
+}

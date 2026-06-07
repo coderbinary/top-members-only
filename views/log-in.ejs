@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/css/logIn.css">
+  <title>Log In to access the Members Only Clubhouse</title>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Log In</h2>
+    <form action="/log-in" method="post">
+      <div class="form-group">
+        <label for="username">Enter your username</label>
+        <input type="text" name="username" id="username">
+      </div>
+      <div class="form-group">
+        <label for="password">Enter password</label>
+        <input type="password" name="password" id="password">
+      </div>
+
+      <% if (locals.errorMessage) { %>
+        <div class="error-container">
+          <small class="error-text"><%= locals.errorMessage %></small>
+        </div>
+      <% } %>
+
+      <button class="submit" type="submit">Submit</button>
+      <div class="signup-suggest">
+        <p>Do not have an account?</p>
+        <a href="/sign-up">Sign Up</a>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
